@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /team/
+Disallow: /crm/
+Disallow: /rounds/
+Disallow: /visit/
+
+Sitemap: https://timberdaletrace.com/sitemap.xml
